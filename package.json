@@ -1,0 +1,15 @@
+{
+  "name": "synthobs-llm-rhyme-cosmic-genome-expedition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LLM / language-pack rhyme · ENGINE_SHELF #54",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FractiAI/synthobs-llm-rhyme-cosmic-genome-expedition.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs"
+  }
+}
